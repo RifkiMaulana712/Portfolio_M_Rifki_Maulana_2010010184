@@ -1,0 +1,107 @@
+body {
+    font-family: Poppins, sans-serif;
+    background: linear-gradient(to bottom right, #ffffff, #eef7ff);
+    margin: 0;
+    color: #333;
+    padding: 0;
+}
+
+h1 {
+    text-align: center; 
+    background-color: #2563eb;
+    color: #ffffff;
+    border: 8px solid #ffffff;
+    padding: 40px 20px;
+    margin-top: 0;
+    margin-bottom: 30px;
+    font-size: 2em;
+    letter-spacing: 1px;
+}
+
+p {
+    font-style: italic;
+    opacity: 1;
+    text-align: center;
+    padding: 30px 20px;
+    margin: 0 auto 40px;
+    max-width: 700px;
+}
+
+img {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #2563eb;
+    margin-bottom: 25px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+h2 {
+    color: #2563eb;
+    border-bottom: 2px solid #2563eb;
+    padding-bottom: 5px;
+    margin: 40px 20px 15px;
+}
+
+ul, ol {
+    line-height: 1.7;
+    margin-left: 40px;
+    margin-bottom: 30px;
+}
+
+.kontak {
+    text-align: center;
+    margin: 40px auto;
+}
+
+.kontak h3 {
+    color: #2563eb;
+    margin-bottom: 15px;
+}
+
+.kontak ul {
+    list-style: none;
+    padding: 0;
+}
+
+.kontak li {
+    display: inline-block;
+    margin: 10px;
+}
+
+.kontak a {
+    text-decoration: none;
+    color: #2563eb;
+    border: 2px solid #2563eb;
+    padding: 10px 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.kontak a:hover {
+    background-color: #2563eb;
+    color: white;
+}
+
+footer {
+    text-align: center;
+    background-color: #2563eb;
+    color: white;
+    padding: 15px;
+    font-size: 1em
+}
+
+button {
+    display: block;
+    margin-left: auto;
+    padding: 7.5px;
+    margin-right: auto;
+    margin-bottom: 25px;
+    color: #2563eb;
+    background-color: white;
+    border-color: #2563eb;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
